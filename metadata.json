@@ -1,0 +1,7 @@
+{
+  "name": "aOS - AI Tool Set",
+  "description": "An iOS-inspired web OS featuring a functional App Store, installable tools, and advanced Gemini-powered AI apps including Real-time Live Voice and Chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
